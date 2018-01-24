@@ -1,0 +1,10 @@
+- [ ] Frontend
+  - [ ] Loader
+  - [ ] Parser
+  - [ ] Semantic analysis
+  - [ ] Optimization
+- [ ] IR Analysis
+  - [ ] Data flow analysis
+  - [ ] Control flow analysis
+- [ ] Backend
+  - [ ] Code generation
